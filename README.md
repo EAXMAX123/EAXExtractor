@@ -2,14 +2,14 @@
 
 适用于 Android 7.0 及以上的手机。发布包面向 ARM64。支持分享链接预览、文件下载及内置浏览器媒体识别。
 
-- [安卓版下载与对应源码归档](https://github.com/EAXMAX123/EAXExtractor/releases/tag/v0.3.3%2B9)
+- [安卓版下载与对应源码归档](https://github.com/EAXMAX123/EAXExtractor/releases/latest)
 - [Windows 版项目](https://github.com/EAXMAX123/EAXExtractor-Windows)
 
 ## 构建
 
 使用 Flutter 3.41.4、Go 1.24.7、JDK 21、Android SDK 36 和 NDK 28.2.13676358。运行 `pwsh -File tool/build-android.ps1 -BuildConfig config/build.eax.json -Unsigned` 生成用于本地构建验收的未签名发布包。正式签名配置见 [构建文档](docs/BUILDING.md)。
 
-本仓库的客户端来自当前平台 `0.3.3+9` 发布对应的源码归档，保留 Flutter 与 Gopeed 的公共代码、依赖和测试。标签 `source-v0.3.3+9` 对应本次源码提交。
+仓库包含客户端、依赖和测试。每次发布的说明都链接到相应版本的源码标签，并附可下载的源码归档。
 
 GitHub Actions 的上游定义可在 [工作流参考](docs/upstream-workflows/) 中查阅。此公开仓库使用上述本地构建入口。
 
